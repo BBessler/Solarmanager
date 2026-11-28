@@ -275,9 +275,9 @@ sm_health_check() {
 # alte Version laeuft weiter.
 #
 # Welche Laufzeit, bestimmt das Release selbst (Solarmanager.runtimeconfig.json im Archiv),
-# nicht der Kanal und keine feste Nummer hier. Vorgabe 17.11.2026: .NET 10 vorerst nur als
-# Beta - solange nur Beta-Releases mit .NET 10 gebaut sind, installiert ein stabiles Update
-# nichts nach. Ein spaeterer Wechsel (.NET 12) braucht hier keine Aenderung.
+# nicht der Kanal und keine feste Nummer hier. .NET 10 war ab 17.11.2026 zunaechst nur Beta und
+# ist seit 28.11.2026 auch fuer stabil freigegeben. Ein spaeterer Wechsel (.NET 12) braucht hier
+# keine Aenderung.
 #
 # Installiert wird neben die vorhandenen Laufzeiten (.NET 9 bleibt), mit Microsofts
 # dotnet-install.sh in das Verzeichnis des vorhandenen "dotnet". Neuinstallation: /opt/dotnet

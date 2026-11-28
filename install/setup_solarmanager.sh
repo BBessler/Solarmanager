@@ -378,9 +378,9 @@ sm_download "$BACKEND_URL" "$BACKEND_ARCHIV" || exit 1
 # ASP.NET Core Runtime, die dieses Release braucht (runtimeconfig im Archiv), ueber Microsofts
 # dotnet-install.sh nach /opt/dotnet mit Link /usr/local/bin/dotnet - derselbe Ort wie frueher mit
 # dem Fremdskript dotnet9pi. Nur die Laufzeit, kein SDK (Backend-Issue #403). Ohne lesbare
-# runtimeconfig gilt die bisherige Hauptversion 9.0, damit nie ein Pi ohne Laufzeit dasteht.
+# runtimeconfig gilt die aktuelle Hauptversion 10.0, damit nie ein Pi ohne Laufzeit dasteht.
 DOTNET_BENOETIGT=$(sm_dotnet_kanal_aus_archiv "$BACKEND_ARCHIV")
-if ! sm_dotnet_laufzeit_sicherstellen true "${DOTNET_BENOETIGT:-9.0}"; then
+if ! sm_dotnet_laufzeit_sicherstellen true "${DOTNET_BENOETIGT:-10.0}"; then
     rm -f "$BACKEND_ARCHIV"
     echo "[FEHLER] .NET-Laufzeit konnte nicht installiert werden - Installation abgebrochen."
     exit 1
